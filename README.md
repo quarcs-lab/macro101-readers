@@ -7,6 +7,7 @@ The earlier reader notebook edition has been retired. Revised class notebooks ac
 - [Chapter 3 — Why Some Countries Produce More](class-notebooks/ch03/ch03-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch03/ch03-class-notebook.ipynb)
 - [Chapter 4 — Building Capital and Catching Up](class-notebooks/ch04/ch04-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch04/ch04-class-notebook.ipynb)
 - [Chapter 5 — How New Ideas Keep Growth Alive](class-notebooks/ch05/ch05-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch05/ch05-class-notebook.ipynb)
+- [Chapter 6 — Jobs and Pay](class-notebooks/ch06/ch06-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch06/ch06-class-notebook.ipynb)
 
 For the current public learning resources and announcements, visit the [book website](https://quarcs-lab.github.io/macro101-hub/).
 
