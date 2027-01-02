@@ -3,6 +3,7 @@
 The earlier reader notebook edition has been retired. Revised class notebooks accompany the updated public class slides.
 
 - [Chapter 1 — The Big Questions](class-notebooks/ch01/ch01-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch01/ch01-class-notebook.ipynb)
+- [Chapter 4 — Building Capital and Catching Up](class-notebooks/ch04/ch04-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch04/ch04-class-notebook.ipynb)
 
 For the current public learning resources and announcements, visit the [book website](https://quarcs-lab.github.io/macro101-hub/).
 
