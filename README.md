@@ -12,6 +12,7 @@ The earlier reader notebook edition has been retired. Revised class notebooks ac
 - [Chapter 8 — Good Times and Bad Times](class-notebooks/ch08/ch08-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch08/ch08-class-notebook.ipynb)
 - [Chapter 9 — How Interest Rates Move Spending](class-notebooks/ch09/ch09-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch09/ch09-class-notebook.ipynb)
 - [Chapter 10 — How Central Banks Steer the Economy](class-notebooks/ch10/ch10-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch10/ch10-class-notebook.ipynb)
+- [Chapter 11 — Why Prices Speed Up and Slow Down](class-notebooks/ch11/ch11-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch11/ch11-class-notebook.ipynb)
 
 For the current public learning resources and announcements, visit the [book website](https://quarcs-lab.github.io/macro101-hub/).
 
