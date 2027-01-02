@@ -16,6 +16,7 @@ The earlier reader notebook edition has been retired. Revised class notebooks ac
 - [Chapter 12 — Shocks and Recoveries](class-notebooks/ch12/ch12-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch12/ch12-class-notebook.ipynb)
 - [Chapter 13 — When Governments Borrow](class-notebooks/ch13/ch13-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch13/ch13-class-notebook.ipynb)
 - [Chapter 14 — Why Countries Trade](class-notebooks/ch14/ch14-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch14/ch14-class-notebook.ipynb)
+- [Chapter 15 — What a Currency Is Worth](class-notebooks/ch15/ch15-class-notebook.ipynb) · [Open in Colab](https://colab.research.google.com/github/quarcs-lab/macro101-readers/blob/main/class-notebooks/ch15/ch15-class-notebook.ipynb)
 
 For the current public learning resources and announcements, visit the [book website](https://quarcs-lab.github.io/macro101-hub/).
 
